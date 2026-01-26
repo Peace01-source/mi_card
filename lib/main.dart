@@ -22,15 +22,18 @@ class MyApp extends StatelessWidget {
               ),
             Text('Adesokan Iyanu Peace',
             style: TextStyle(
-              color: Colors.white,
               fontWeight: FontWeight.bold,
+              fontFamily: 'Pacifico',
+              color: Colors.white,
               fontSize: 25,
             ),
             ),
             Text('FLUTTER APP DEVELOPER',
               style: TextStyle(
-                color: Colors.white,
+                fontWeight: FontWeight.bold,
+                fontFamily: 'Saira',
                 fontSize: 15,
+                color: Colors.white,
               ),
             ),
             Container(
